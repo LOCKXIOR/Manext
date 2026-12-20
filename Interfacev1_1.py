@@ -7,7 +7,7 @@ class Interface:
     def __init__(self,app):
         
         self.old = []
-        self.test = True
+        self.test = False
         
         self.lieu_de_travail = os.getcwd()
         
@@ -124,7 +124,7 @@ class Interface:
             fr.exec_()
             self.applied = True
         else:
-            self.old.append[self.affi.toPlainText()]
+            self.old.append(self.affi.toPlainText())
             fr = QErrorMessage(self.window)
             self.op.fait_la_propo()
             fr.showMessage("Important : Modifications appliquées !")
@@ -138,7 +138,7 @@ if __name__ == "__main__":
     app.setStyleSheet("""
 
 QWidget {
-background-color: white;
+background-color: #E5E4E2;
 }
 
 QLineEdit {
@@ -165,7 +165,14 @@ QPlainTextEdit:focus {
 }
 
 QPushButton {
-    background-color: gray;
+    background-color: #696969;
+    color: #ffffff;
+    border-radius: 15px;
+    padding: 10px 20px;
+}
+
+QPushButton:hover {
+    background-color: #525252;
     color: #ffffff;
     border-radius: 15px;
     padding: 10px 20px;
